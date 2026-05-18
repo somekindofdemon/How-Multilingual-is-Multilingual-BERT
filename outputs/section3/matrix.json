@@ -1,0 +1,125 @@
+{
+  "config": {
+    "languages": [
+      [
+        "fr",
+        "UD_French-Sequoia/fr_sequoia"
+      ],
+      [
+        "en",
+        "UD_English-GUM/en_gum"
+      ],
+      [
+        "zh",
+        "UD_Chinese-GSDSimp/zh_gsdsimp"
+      ],
+      [
+        "ko",
+        "UD_Korean-Kaist/ko_kaist"
+      ],
+      [
+        "ar",
+        "UD_Arabic-PADT/ar_padt"
+      ]
+    ],
+    "train_cap": 2000,
+    "seed": 42,
+    "epochs": 3,
+    "batch_size": 8,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "checkpoint": "bert-base-multilingual-cased"
+  },
+  "sizes": {
+    "fr": {
+      "train": 2000,
+      "dev": 412,
+      "test": 456
+    },
+    "en": {
+      "train": 2000,
+      "dev": 1575,
+      "test": 1464
+    },
+    "zh": {
+      "train": 2000,
+      "dev": 500,
+      "test": 500
+    },
+    "ko": {
+      "train": 2000,
+      "dev": 2066,
+      "test": 2287
+    },
+    "ar": {
+      "train": 2000,
+      "dev": 909,
+      "test": 680
+    }
+  },
+  "per_language_meta": {
+    "fr": {
+      "train_seconds": 477.05736088752747,
+      "dev_accuracy_after_3_epochs": 0.9861155272919979,
+      "self_test_accuracy": 0.987160441426146
+    },
+    "en": {
+      "train_seconds": 459.34391498565674,
+      "dev_accuracy_after_3_epochs": 0.9739708325641498,
+      "self_test_accuracy": 0.9713145965548504
+    },
+    "zh": {
+      "train_seconds": 508.3275167942047,
+      "dev_accuracy_after_3_epochs": 0.9453612317410186,
+      "self_test_accuracy": 0.9520399666944214
+    },
+    "ko": {
+      "train_seconds": 503.86418104171753,
+      "dev_accuracy_after_3_epochs": 0.941846665084263,
+      "self_test_accuracy": 0.9263202425438906
+    },
+    "ar": {
+      "train_seconds": 731.6495690345764,
+      "dev_accuracy_after_3_epochs": 0.9576811066618129,
+      "self_test_accuracy": 0.9520578256379997
+    }
+  },
+  "matrix": {
+    "fr": {
+      "fr": 0.987160441426146,
+      "en": 0.8492475067996373,
+      "zh": 0.6474604496253122,
+      "ko": 0.6140449834308679,
+      "ar": 0.6716329842159611
+    },
+    "en": {
+      "fr": 0.8797750424448217,
+      "en": 0.9713145965548504,
+      "zh": 0.648293089092423,
+      "ko": 0.5976873722061623,
+      "ar": 0.5036141023749816
+    },
+    "zh": {
+      "fr": 0.6803904923599321,
+      "en": 0.6488485947416138,
+      "zh": 0.9520399666944214,
+      "ko": 0.5767115560882747,
+      "ar": 0.4496730097851207
+    },
+    "ko": {
+      "fr": 0.5515704584040747,
+      "en": 0.5687035358114234,
+      "zh": 0.6282264779350542,
+      "ko": 0.9263202425438906,
+      "ar": 0.5002704430348626
+    },
+    "ar": {
+      "fr": 0.6363539898132428,
+      "en": 0.5897008159564823,
+      "zh": 0.5076602830974188,
+      "ko": 0.4658393851794402,
+      "ar": 0.9520578256379997
+    }
+  },
+  "n_labels": 17
+}

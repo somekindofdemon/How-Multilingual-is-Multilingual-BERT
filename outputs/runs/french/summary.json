@@ -1,0 +1,26 @@
+{
+  "language": "fr",
+  "prefix": "UD_French-Sequoia/fr_sequoia",
+  "label2id": {
+    "ADJ": 0,
+    "ADP": 1,
+    "ADV": 2,
+    "AUX": 3,
+    "CCONJ": 4,
+    "DET": 5,
+    "INTJ": 6,
+    "NOUN": 7,
+    "NUM": 8,
+    "PRON": 9,
+    "PROPN": 10,
+    "PUNCT": 11,
+    "SCONJ": 12,
+    "SYM": 13,
+    "VERB": 14,
+    "X": 15,
+    "ADP+DET": 16,
+    "ADP+PRON": 17
+  },
+  "dev_accuracy": 0.9865184727796645,
+  "test_accuracy": 0.9880830080131497
+}

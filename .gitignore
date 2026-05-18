@@ -1,0 +1,25 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Claude Code local config
+.claude/
+
+# UD treebanks (4.4 GB — download separately from universaldependencies.org)
+Universal Dependencies 2/
+
+# Reference PDFs (lab handout + Pires et al. — not redistributed)
+tp_multilinguality.pdf
+How_Multilingual_is_Multilingual_BERT.pdf
+
+# Answers (graded deliverable — not public)
+answers.md
+answers.docx
+
+# Empty training run dirs (HF Trainer creates these even with save_strategy="no")
+outputs/section3/runs/
